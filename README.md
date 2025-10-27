@@ -1,0 +1,1 @@
+A Pairs Trading Strategy with KMB and CL backtested and ran on a paper trade aswell
